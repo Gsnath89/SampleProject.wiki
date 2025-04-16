@@ -8,4 +8,7 @@ Below docs are for reference
 [BRD_FraudCheck_Related_Enhancements_CR_1.3 (VS Inputs).docx](https://github.com/user-attachments/files/18272430/BRD_FraudCheck_Related_Enhancements_CR_1.3.VS.Inputs.docx)
 
 
-[Bulk upload functionality for menu HLASPAY-Requirement Specification Approach -1.1.V1.1 (1).docx](https://github.com/user-attachments/files/19644899/Bulk.upload.functionality.for.menu.HLASPAY-Requirement.Specification.Approach.-1.1.V1.1.1.docx)
+
+[Easy PL Offer Document (1).pdf](https://github.com/user-attachments/files/19775587/Easy.PL.Offer.Document.1.pdf)
+
+[IND_IL_CR 102_V5_1-8.pdf](https://github.com/user-attachments/files/19775589/IND_IL_CR.102_V5_1-8.pdf)
