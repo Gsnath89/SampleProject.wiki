@@ -12,3 +12,5 @@ Below docs are for reference
 [Easy PL Offer Document (1).pdf](https://github.com/user-attachments/files/19775587/Easy.PL.Offer.Document.1.pdf)
 
 [IND_IL_CR 102_V5_1-8.pdf](https://github.com/user-attachments/files/19775589/IND_IL_CR.102_V5_1-8.pdf)
+
+[IND_IL_CR105_V5.0.pdf](https://github.com/user-attachments/files/19844466/IND_IL_CR105_V5.0.pdf)
